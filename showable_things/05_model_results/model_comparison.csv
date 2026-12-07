@@ -1,0 +1,5 @@
+model,accuracy,macro_f1
+Logistic regression,0.9620,0.9632
+Decision tree,0.9660,0.9663
+Random forest,0.9680,0.9683
+SVM (RBF),0.9720,0.9726
